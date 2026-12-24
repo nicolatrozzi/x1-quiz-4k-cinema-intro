@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>X1 QUIZ · Epische 4K Kino-Logoanimation (3840x2160 · 24fps · 48kHz/24-Bit)</title>
+  <style>
+    :root {
+      --bg: #05070c;
+      --fg: #f3f5f8;
+      --muted: #98a2b3;
+      --line: rgba(255, 255, 255, 0.14);
+      --accent: #d9b56a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 24px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+    }
+    h1 {
+      font-size: clamp(1.35rem, 2.4vw, 1.9rem);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 0.92rem;
+      letter-spacing: 0.03em;
+    }
+    .stage {
+      width: 100%;
+      background: #000;
+      aspect-ratio: 16 / 9;
+      border: 1px solid var(--line);
+      overflow: hidden;
+    }
+    video {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
+      background: #000;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 22px;
+      align-items: center;
+    }
+    a.btn {
+      display: inline-block;
+      padding: 10px 18px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-decoration: none;
+      border: 1px solid var(--line);
+      color: var(--fg);
+      transition: border-color 0.2s, background 0.2s;
+    }
+    a.btn.primary {
+      background: var(--fg);
+      color: #05070c;
+      border-color: var(--fg);
+    }
+    a.btn:hover {
+      border-color: var(--accent);
+    }
+    .specs {
+      margin-top: 34px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .spec-item h2 {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    .spec-item p {
+      font-size: 0.95rem;
+      color: var(--fg);
+    }
+    .hero-still {
+      margin-top: 34px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+    .hero-still h2 {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .hero-still img {
+      width: 100%;
+      display: block;
+      border: 1px solid var(--line);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>X1 QUIZ · 4K Kino-Logoanimation</h1>
+      <p class="sub">10,0 s · 3840x2160 UHD · 24 fps · 48 kHz / 24-Bit Stereo-Master</p>
+    </header>
+
+    <section class="stage" aria-label="Video-Vorschau mit Kino-Sound">
+      <video controls playsinline preload="metadata" poster="01_X1QUIZ_4K_Cinema_Hero.jpg">
+        <source src="X1_QUIZ_Preview_1080p.mp4" type="video/mp4" />
+        Ihr Browser unterstützt das HTML5-Videoformat nicht.
+      </video>
+    </section>
+
+    <section class="actions">
+      <a class="btn primary" href="X1_QUIZ_Cinema_Intro_4K_3840x2160.mp4" download>4K UHD MP4 herunterladen (3840x2160)</a>
+      <a class="btn" href="X1_QUIZ_Preview_1080p.mp4" download>1080p Vorschau MP4</a>
+      <a class="btn" href="X1_QUIZ_Cinema_Audio_48kHz_24bit.wav" download>Kino-Audio WAV (48 kHz / 24-Bit)</a>
+    </section>
+
+    <section class="specs" aria-label="Technische Spezifikationen">
+      <div class="spec-item">
+        <h2>Auflösung &amp; Bildrate</h2>
+        <p>Echtes 4K UHD (3840x2160), 24 fps, 10,00 s (240 Frames), gerendert in Blender 4.5 Cycles</p>
+      </div>
+      <div class="spec-item">
+        <h2>Original-Logo-Treue</h2>
+        <p>Direkt aus Ihrer offiziellen SVG-Vektordatei extrudiert, mit mehrschichtiger Chrom- und Titan-Kante</p>
+      </div>
+      <div class="spec-item">
+        <h2>Kino-Sounddesign</h2>
+        <p>48 kHz / 24-Bit PCM Stereo-Master (MOV + separate WAV), tiefer Sub-Bass-Anstieg, metallischer Impact und ruhiger Ausklang</p>
+      </div>
+      <div class="spec-item">
+        <h2>Übergabe bei Zuschlag</h2>
+        <p>4K MP4 (H.264), 4K MOV mit unkomprimiertem 48 kHz/24-Bit PCM-Ton, separate WAV-Spur und volle 4K-Standbilder</p>
+      </div>
+    </section>
+
+    <section class="hero-still">
+      <h2>4K-Schlüsselbild · Finaler Lockup</h2>
+      <img src="01_X1QUIZ_4K_Cinema_Hero.jpg" alt="X1 QUIZ 4K Kino-Schlüsselbild" />
+    </section>
+  </main>
+</body>
+</html>
